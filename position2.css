@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 100px;
+    background-color: rgb(21, 21, 19);
+
+    width: 100%;
+    position: fixed;
+
+    top: 0px;
+    z-index: 1;
+}
+header{
+    height: 300px;
+    background: linear-gradient(rgb(77, 12, 228),rgb(238, 243, 244));
+
+    margin-top: 100px;
+}
+main{
+    height: 300px;
+    background:linear-gradient(rgba(158, 235, 135, 0.766),black);
+}
+section{
+    height: 300px;
+    background: linear-gradient(green,black);
+}
+article{
+    height: 300px;
+    background: linear-gradient(red,black);
+}
+aside{
+    height: 300px;
+    background: linear-gradient(rgb(236, 11, 150),grey);
+}
+footer{
+    height: 300px;
+    background: linear-gradient(white,black);
+}
+header > button{
+    padding: 20px 30px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: azure;
+
+    color: black;
+    letter-spacing: 1.4px;
+    border: none;
+
+    position: fixed;
+    right: 0px;
+
+}
+main > button{
+    padding: 20px 30px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(235, 45, 7);
+
+    color: white;
+    letter-spacing: 1.4px;
+    border: none;
+
+    position: sticky;
+    top: 150px;
+
+}
+header > h1{
+    text-align: center;
+    color: white;
+    text-transform: capitalize;
+    text-shadow: 4px 3px 3px black;
+    letter-spacing: 1.5px;
+
+}

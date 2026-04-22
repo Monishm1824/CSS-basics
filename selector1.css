@@ -1,0 +1,35 @@
+/* selectors */
+h1{
+    color: brown;
+}
+#para1{
+    color: rgb(175, 94, 8);
+}
+/*choosing card 1 and 3*/
+.card{
+
+    background-color: blanchedalmond;
+    height: 100px;
+    width: 200px;
+}
+/* choosing card 2 and 4*/
+.cards{
+
+    background-color: chartreuse;
+    height: 100px;
+    width: 200px;
+}
+
+/* universal selectors*/
+
+*{
+    font-style: italic;
+}
+#para1,h3{
+
+    text-decoration: underline;
+}
+.card{
+
+    border-radius: 10px;
+}
